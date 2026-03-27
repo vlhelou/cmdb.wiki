@@ -6,5 +6,5 @@ e após o registro da primeira senha a aplicação deve ser reiniciada
 
 ## Restart da aplicação
 ```
-docker compose up -d
+docker compose restart
 ```
