@@ -12,6 +12,10 @@ no arquivo inicia ajusta a senha o usuário do banco para aplicação
 ```
 edit ..\..\Banco\docker\scripts\inicio.sql
 ```
+Edição do arquivo .env que ajusta a senha para conectar no banco de dados
+```
+edit .env
+```
 
 
 copia e executa o arquivo inicial para o banco de dados
