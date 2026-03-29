@@ -4,10 +4,6 @@ ir para o diretório do compose completo
 cd cmdb\Compose\cmdb-completo
 ```
 
-Executa somente o container do banco de dados
-```
-docker compose -f 'docker-compose.yaml' up -d --build 'db' 
-```
 no arquivo inicia ajusta a senha o usuário do banco para aplicação
 ```
 edit ..\..\Banco\docker\scripts\inicio.sql
@@ -15,6 +11,11 @@ edit ..\..\Banco\docker\scripts\inicio.sql
 Edição do arquivo .env que ajusta a senha para conectar no banco de dados
 ```
 edit .env
+```
+
+Executa somente o container do banco de dados
+```
+docker compose -f 'docker-compose.yaml' up -d --build 'db' 
 ```
 
 
